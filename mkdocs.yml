@@ -59,6 +59,10 @@ markdown_extensions:
 - admonition
 - pymdownx.details
 - pymdownx.superfences
+- pymdownx.caret
+- pymdownx.keys
+- pymdownx.mark
+- pymdownx.tilde
 
 nav:
 - index.md
@@ -66,6 +70,9 @@ nav:
   - blog/index.md
 - Projects:
   - Open source projects:
-    - projects/open_source/sanbot/sanbot_hardware_overview.md
+    - Reviving the Sanbot Elf: 
+      - projects/open_source/sanbot/reviving_the_sanbot_elf.md
+      - Reverse engineered Hardware:
+        - projects/open_source/sanbot/sanbot_elf_tablet_hw.md
 - About us:
   - about us/about_us.md

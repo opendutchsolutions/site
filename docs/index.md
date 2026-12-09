@@ -8,7 +8,7 @@ We build new systems.
 We restore existing ones.  
 And when necessary, we analyze them to ensure interoperability and long-term usability.
 
-Our goal is simple: technology should remain usable, maintainable, and understandable — even years after it leaves the factory.
+Our goal is simple: technology should remain usable, maintainable, and understandable years after it leaves the factory.
 
 ---
 

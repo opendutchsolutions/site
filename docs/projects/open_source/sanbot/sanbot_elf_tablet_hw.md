@@ -41,8 +41,8 @@ When searching on the internet, I could not find information about this panel. B
 
 ## Mainboard
 
-![Photo of the Sanbot Tablet Mainboard Rev1.1A from the front](../../../blog/assets/sanbot_a83t_tablet_front_v1.1.JPG)
-![Photo of the Sanbot Tablet Mainboard Rev1.1A from the back](../../../blog/assets/sanbot_a83t_tablet_back_v1.1.JPG)
+![Photo of the Sanbot Tablet Mainboard Rev1.1A from the front](assets/sanbot_a83t_tablet_front_v1.1.JPG)
+![Photo of the Sanbot Tablet Mainboard Rev1.1A from the back](assets/sanbot_a83t_tablet_back_v1.1.JPG)
 
 ### The A83T SOC
 

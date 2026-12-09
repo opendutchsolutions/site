@@ -1,1 +1,0 @@
-# Sanbot Elf hardware overview

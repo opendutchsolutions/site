@@ -32,7 +32,7 @@ The tablet runs on an Allwinner A83T octa-core processor with SGX544MP1 GPU, 2GB
 
 ## Panel
 
-![Photo of the Sanbot LCD Panel from backside](../../../blog/assets/sanbot_panel.JPG)
+![Photo of the Sanbot LCD Panel from backside](assets/sanbot_panel.JPG)
 
 The panel is a `KD101N38-34NA-C2` from Kingdisplay. Kingdisplay is a well-known maker of small and mid-size LCD panels which are usually used in tablets such as
 Acer, ASUS and RCA. 

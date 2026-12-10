@@ -70,9 +70,10 @@ nav:
   - blog/index.md
 - Projects:
   - Open source projects:
-    - Reviving the Sanbot Elf: 
+    - Reviving the Sanbot Elf:
       - projects/open_source/sanbot/reviving_the_sanbot_elf.md
       - Reverse engineered Hardware:
         - projects/open_source/sanbot/sanbot_elf_tablet_hw.md
+        - projects/open_source/sanbot/sanbot_elf_power_board.md
 - About us:
   - about us/about_us.md

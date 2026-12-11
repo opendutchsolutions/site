@@ -2,7 +2,7 @@
 
 The Sanbot Power board (V3.0) is the board in the robot responsible for charging and regulating the incoming 16.8v (4s10p Li-ion) pack to two regulated 12v outputs. This is done using a TI BQ24610 battery charger IC and two TI LM25116 synchronous buck converters.
 
-The 12v regulated outputs connect to the big mainboard on the backside of the robot and the smaller board in the middle of the robot that controls the electronics in the Head of the robot.
+The 12v regulated outputs connect to the robot-mcu down board and the robot-mcu head board.
 
 The power switch is connected to the connector called POWER_SW, which literally switches the Battery output to the input of the voltage converters. This is done directly without a mosfet switch or a soft-latch. Instead they rely on the soft-start circuit of the dc-dc converters to prevent huge power transients. However, the 680 µF bulk capacitor on the converter input is connected directly to the battery, so the turn-on surge is only limited by wiring and battery resistance (an estimated 100+ A for tens of microseconds).
 

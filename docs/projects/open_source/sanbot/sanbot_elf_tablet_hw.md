@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Sanbot Elf Tablet
 
 The Sanbot Elf contains a tablet which runs Android 6 (or on some non-updated models Android 4.4 KitKat). The tablet is responsible for interacting with the user and the various control boards inside the Robot over USB. 

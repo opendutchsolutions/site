@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Sanbot Elf Power Board
 
 The Sanbot Power board (V3.0) is the board in the robot responsible for charging and regulating the incoming 16.8v (4s10p Li-ion) pack to two regulated 12v outputs. This is done using a TI BQ24610 battery charger IC and two TI LM25116 synchronous buck converters.

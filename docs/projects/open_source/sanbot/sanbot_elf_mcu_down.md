@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Sanbot Elf MCU Down
 
 The MCU Down board (ROBOT-MCU-DOWN, also called MCU Body) sits in the body of the robot. It drives the three wheel motors and the two arm motors, and reads almost all sensors in the body: distance and cliff sensors, PIR motion sensors, touch sensors, the IMU, the arm limit switches and the IR docking sensors.

@@ -75,5 +75,8 @@ nav:
       - Reverse engineered Hardware:
         - projects/open_source/sanbot/sanbot_elf_tablet_hw.md
         - projects/open_source/sanbot/sanbot_elf_power_board.md
+        - projects/open_source/sanbot/sanbot_elf_battery.md
+        - projects/open_source/sanbot/sanbot_elf_mcu_head.md
+        - projects/open_source/sanbot/sanbot_elf_mcu_down.md
 - About us:
   - about us/about_us.md

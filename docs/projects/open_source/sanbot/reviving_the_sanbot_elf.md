@@ -8,6 +8,9 @@ comments: true
 
 ![Block diagram of the Sanbot Elf showing the tablet, MCU Head and MCU Body boards and their peripherals](assets/sanbot_elf_full_block_diagram.png)
 
+!!! note "Source"
+    This block diagram was taken from [Igor Lirussi's thesis](https://amslaurea.unibo.it/id/eprint/19120/1/lirussi_igor_tesi.pdf) (University of Bologna). All credits for the diagram go to the author.
+
 The Sanbot Elf is built around an Android tablet that is connected over USB to two control boards: the MCU Head board in the head and the MCU Body board in the body. The two MCU boards are also connected to each other over RS232. Each board drives the motors, LEDs and sensors in its part of the robot. The tablet itself handles the HD camera, the 3D camera, the microphones and WiFi.
 
 Not shown in the diagram is the power board, which charges the battery and supplies 12 V to both MCU boards.

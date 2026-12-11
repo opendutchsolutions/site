@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Sanbot Elf MCU Head
 
 The MCU Head board sits in the head of the robot. It is built around an STM32F103ZDT6 microcontroller, which drives the head pan & tilt motors, the RGB ear LEDs, the OLED eyes and reads the touch sensors and limit switches.

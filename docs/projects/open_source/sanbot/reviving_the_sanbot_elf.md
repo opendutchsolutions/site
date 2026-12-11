@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Reviving the Sanbot Elf
 
 ## Overview

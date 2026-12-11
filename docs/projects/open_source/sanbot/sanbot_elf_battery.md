@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Sanbot Elf Battery
 
 The Sanbot Elf runs on a 4S Li-ion battery pack (16.8 V fully charged) which sits in a compartment at the back of the robot. The pack contains a TI BQ3055 battery manager, a 2-4 series Li-ion pack manager with an integrated fuel gauge, which reports the state of the battery over SMBus.

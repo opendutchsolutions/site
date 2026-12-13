@@ -1,0 +1,1873 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../sanbot_elf_tablet_hw/">
+      
+      
+        <link rel="next" href="../sanbot_elf_battery/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/ODS_thumbnail.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Sanbot Elf Power Board - OpenDutchSolutions</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/ods.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sanbot-elf-power-board" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="OpenDutchSolutions" class="md-header__button md-logo" aria-label="OpenDutchSolutions" data-md-component="logo">
+      <img id="logo_dark_mode" src="../../../../ODS_thumbnail.svg" alt="logo">
+<img id="logo_light_mode" src="../../../../ODS_thumbnail_white.svg" alt="logo">
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            OpenDutchSolutions
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sanbot Elf Power Board
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5M7 15a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Welcome
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../blog/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Blog
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../reviving_the_sanbot_elf/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Projects
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../about%20us/about_us/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  About us
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="OpenDutchSolutions" class="md-nav__button md-logo" aria-label="OpenDutchSolutions" data-md-component="logo">
+      <img id="logo_dark_mode" src="../../../../ODS_thumbnail.svg" alt="logo">
+<img id="logo_light_mode" src="../../../../ODS_thumbnail_white.svg" alt="logo">
+    </a>
+    OpenDutchSolutions
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../blog/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blog
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archive
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archive
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../blog/archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Categories
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Categories
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../blog/category/repair-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repair work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../blog/category/reverse-engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reverse engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../blog/category/robots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Robots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../blog/category/sanbot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open source projects
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Open source projects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_1_1" id="__nav_3_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviving the Sanbot Elf
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reviving the Sanbot Elf
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reviving_the_sanbot_elf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviving the Sanbot Elf
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_1_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_1_1_2" id="__nav_3_1_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reverse engineered Hardware
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_1_1_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reverse engineered Hardware
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sanbot_elf_tablet_hw/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf Tablet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf Power Board
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf Power Board
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Photos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#full-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full specifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connectors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weak-points-failure-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weak points / failure points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kicad-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KiCad files
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sanbot_elf_battery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf Battery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sanbot_elf_mcu_head/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf MCU Head
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sanbot_elf_mcu_down/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sanbot Elf MCU Down
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About us
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About us
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../about%20us/about_us/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About OpenDutchSolutions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Photos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#full-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full specifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connectors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weak-points-failure-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weak points / failure points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kicad-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KiCad files
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sanbot-elf-power-board">Sanbot Elf Power Board</h1>
+<p>The Sanbot Power board (V3.0) is the board in the robot responsible for charging and regulating the incoming 16.8v (4s10p Li-ion) pack to two regulated 12v outputs. This is done using a TI BQ24610 battery charger IC and two TI LM25116 synchronous buck converters.</p>
+<p>The 12v regulated outputs connect to the robot-mcu down board and the robot-mcu head board.</p>
+<p>The power switch is connected to the connector called POWER_SW, which literally switches the Battery output to the input of the voltage converters. This is done directly without a mosfet switch or a soft-latch. Instead they rely on the soft-start circuit of the dc-dc converters to prevent huge power transients. However, the 680 µF bulk capacitor on the converter input is connected directly to the battery, so the turn-on surge is only limited by wiring and battery resistance (an estimated 100+ A for tens of microseconds).</p>
+<h2 id="photos">Photos</h2>
+<p><img alt="Photo of the Sanbot Power Board from the front" src="../assets/sanbot_robot_power_board_front.JPG" />
+<img alt="Photo of the Sanbot Power Board from the back" src="../assets/sanbot_robot_power_board_back.png" /></p>
+<h2 id="full-specifications">Full specifications</h2>
+<p><strong>General</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>ROBOT-POWER-V3</td>
+</tr>
+<tr>
+<td><strong>Board size</strong></td>
+<td>120 × 90 mm, 4 × M3 mounting holes</td>
+</tr>
+<tr>
+<td><strong>Function</strong></td>
+<td>Adapter input, 4S Li-ion charger with power path, two 12 V buck outputs</td>
+</tr>
+<tr>
+<td><strong>Main ICs</strong></td>
+<td>1 × TI BQ24610 (charger), 2 × TI LM25116 (buck controllers)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Input (adapter)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Connectors</strong></td>
+<td>J2, J4: Molex KK 396, 2-pin, wired in parallel</td>
+</tr>
+<tr>
+<td><strong>Recommended adapter</strong></td>
+<td>19 V</td>
+</tr>
+<tr>
+<td><strong>Max continuous input</strong></td>
+<td>22 V (max. standoff voltage of the SMCJ22CA TVS diode)</td>
+</tr>
+<tr>
+<td><strong>Input fuse</strong></td>
+<td>7.0 A hold, 30 V, resettable PTC (JK30-700)</td>
+</tr>
+<tr>
+<td><strong>Input current limit</strong></td>
+<td>4.49 A^[1]</td>
+</tr>
+<tr>
+<td><strong>Reverse/blocking FETs</strong></td>
+<td>2 × SI4401DY P-ch, back to back (ACFET/RBFET)</td>
+</tr>
+<tr>
+<td><strong>Input bulk capacitor</strong></td>
+<td>680 µF 50 V</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Battery charger (BQ24610)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chemistry</strong></td>
+<td>Li-ion, 4S</td>
+</tr>
+<tr>
+<td><strong>Charge voltage</strong></td>
+<td>16.84 V (4.21 V/cell)^[2]</td>
+</tr>
+<tr>
+<td><strong>Charge voltage trim</strong></td>
+<td>VR1, not populated^[3]</td>
+</tr>
+<tr>
+<td><strong>Fast-charge current</strong></td>
+<td>3.51 A^[4]</td>
+</tr>
+<tr>
+<td><strong>Pre-charge current</strong></td>
+<td>163 mA</td>
+</tr>
+<tr>
+<td><strong>Switching frequency</strong></td>
+<td>600 kHz (fixed)</td>
+</tr>
+<tr>
+<td><strong>Power stage</strong></td>
+<td>2 × CMS8447B-VB (40 V N-ch, SO-8), 6.8 µH inductor</td>
+</tr>
+<tr>
+<td><strong>Battery FET</strong></td>
+<td>AOD4185 (P-ch, -40 V, DPAK), power path from battery to system</td>
+</tr>
+<tr>
+<td><strong>Temperature sensing</strong></td>
+<td>Disabled, TS pin fixed at VREF/2 (no thermistor)</td>
+</tr>
+<tr>
+<td><strong>Termination / safety timer</strong></td>
+<td>Disabled (TTC tied to GND)</td>
+</tr>
+<tr>
+<td><strong>Battery connector</strong></td>
+<td>J10 Molex Mini-Fit Jr 2×5: pins 6-10 = +BATT, pins 1-5 = GND</td>
+</tr>
+<tr>
+<td><strong>Battery SMBus</strong></td>
+<td>J3 JST PH 3-pin (GND/SDA/SCL), passed straight through to J9</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Power switch</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Connector</strong></td>
+<td>J1 Molex Mini-Fit Jr 2×2</td>
+</tr>
+<tr>
+<td><strong>Function</strong></td>
+<td>Connects system power (pins 2, 4) to the input of the buck converters (pins 1, 3)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>12 V outputs (2 × LM25116 synchronous buck)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Top MCU</strong></th>
+<th><strong>Bottom MCU</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Output voltage</strong></td>
+<td>12.05 V^[5]</td>
+<td>12.05 V</td>
+</tr>
+<tr>
+<td><strong>Connector</strong></td>
+<td>J8 Mini-Fit Jr 2×4</td>
+<td>J7 Mini-Fit Jr 2×4</td>
+</tr>
+<tr>
+<td><strong>Pinout</strong></td>
+<td>pins 5-8 = 12 V, pins 1-4 = GND</td>
+<td>pins 5-8 = 12 V, pins 1-4 = GND</td>
+</tr>
+<tr>
+<td><strong>MOSFETs</strong></td>
+<td>2 × SSD30N03J (30 V, 30 A, DPAK)</td>
+<td>2 × SSD30N03J</td>
+</tr>
+<tr>
+<td><strong>Inductor</strong></td>
+<td>6.8 µH, 12.5 × 12.5 mm shielded</td>
+<td>6.8 µH, 12.5 × 12.5 mm shielded</td>
+</tr>
+<tr>
+<td><strong>Current sense</strong></td>
+<td>3 mΩ (2512), low side</td>
+<td>3 mΩ (2512), low side</td>
+</tr>
+<tr>
+<td><strong>Switching frequency</strong></td>
+<td>~270 kHz</td>
+<td>~270 kHz</td>
+</tr>
+<tr>
+<td><strong>Input UVLO</strong></td>
+<td>~10.2 V</td>
+<td>~10.2 V</td>
+</tr>
+<tr>
+<td><strong>Output capacitors</strong></td>
+<td>2200 µF 25 V + 2.2 µF</td>
+<td>2200 µF 25 V + 2.2 µF</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status and I/O</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>J9 (JST PH 5-pin)</strong></td>
+<td>1 = SCL, 2 = SDA, 3 = GND, 4 = STAT1 (charging), 5 = PG (adapter good)</td>
+</tr>
+<tr>
+<td><strong>LEDs</strong></td>
+<td>D3 = charging (STAT1), D4 = power good</td>
+</tr>
+</tbody>
+</table>
+<p>[1]: ACSET divider 100k/37.4k from VREF (3.3 V) over a 10 mΩ input sense resistor: I = V<sub>ACSET</sub> / (20 × R<sub>sense</sub>)</p>
+<p>[2]: V<sub>BAT</sub> = 2.1 V × (1 + (22k + 680k) / 100k)</p>
+<p>[3]: VR1 sits in parallel with the 22k resistor in the feedback divider, so it can be used to trim the charge voltage. It is not populated on the stock board.</p>
+<p>[4]: ISET1 divider 100k/27k from VREF (3.3 V) over a 10 mΩ battery sense resistor: I = V<sub>ISET1</sub> / (20 × R<sub>sense</sub>)</p>
+<p>[5]: V<sub>OUT</sub> = 1.215 V × (1 + 10.7k / 1.2k)</p>
+<h2 id="connectors">Connectors</h2>
+<table>
+<thead>
+<tr>
+<th><strong>Ref</strong></th>
+<th><strong>Name</strong></th>
+<th><strong>Type</strong></th>
+<th><strong>Pitch</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J1</td>
+<td>POWER_SW</td>
+<td>Molex Mini-Fit Jr 2×2</td>
+<td>4.20 mm</td>
+</tr>
+<tr>
+<td>J2, J4</td>
+<td>POWER_IN</td>
+<td>Molex KK 396 1×2</td>
+<td>3.96 mm</td>
+</tr>
+<tr>
+<td>J3</td>
+<td>BAT_SMBUS_IN</td>
+<td>JST PH 1×3</td>
+<td>2.00 mm</td>
+</tr>
+<tr>
+<td>J7</td>
+<td>POWER_OUT_BOT_MCU</td>
+<td>Molex Mini-Fit Jr 2×4</td>
+<td>4.20 mm</td>
+</tr>
+<tr>
+<td>J8</td>
+<td>POWER_OUT_TOP_MCU</td>
+<td>Molex Mini-Fit Jr 2×4</td>
+<td>4.20 mm</td>
+</tr>
+<tr>
+<td>J9</td>
+<td>STA1</td>
+<td>JST PH 1×5</td>
+<td>2.00 mm</td>
+</tr>
+<tr>
+<td>J10</td>
+<td>BAT_IN</td>
+<td>Molex Mini-Fit Jr 2×5</td>
+<td>4.20 mm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="weak-points-failure-points">Weak points / failure points</h2>
+<p><strong>TVS diode (D1, SMCJ22CA)</strong></p>
+<p>So far the only part I had to replace is the TVS diode on the adapter input. It sits directly across the POWER_IN connectors, before the PTC fuse, so it takes every spike coming in from the charger or the charging dock.</p>
+<p>The SMCJ22CA has a standoff voltage of 22 V and starts conducting at 24.4 V (min). That leaves only ~3 V of headroom above a 19 V adapter, so hot-plugging, contact bounce on the dock, or an adapter that overshoots or idles high can push it into conduction. When it fails, it fails short: the PTC trips and the board stops charging, while the robot still runs fine on battery.</p>
+<p>Replacement: SMCJ22CA (bidirectional, SMC / DO-214AB package). If it keeps failing, measure the no-load voltage of your adapter or dock first.</p>
+<p><strong>Other possible weak points (not seen failing yet)</strong></p>
+<ul>
+<li><strong>Power switch contacts:</strong> the turn-on surge into the 680 µF input capacitor (see above) runs through the switch every time, which wears the contacts.</li>
+<li><strong>Battery ageing:</strong> charge termination, the safety timer and temperature sensing are all disabled. The charger holds the pack at 16.84 V for as long as the robot is docked, and relies on the battery's own BMS for protection.</li>
+<li><strong>Electrolytic capacitors:</strong> the input and output electrolytics sit close to the heatsinks and inductors, so they run warm and will dry out over time.</li>
+</ul>
+<h2 id="kicad-files">KiCad files</h2>
+<p>A reverse-engineered KiCad schematic and PCB of the board are available.</p>
+<p>Please note that the schematic is around 95% complete and was mostly figured out by beeping the board out manually.
+So the capacitor value's for the ceramics might be guessed and some DNP/caps are missing in the schematic.</p>
+<p>The most crucial things are in there and probably correct though. But when trying to alter the circuit, and you're not sure
+if the value thats listed is okay, ask LLM with the datasheet of the ic for help or seek contact with us.</p>
+<ul>
+<li><a href="../assets/SanBot_Robot_Power_V3.kicad_sch">SanBot_Robot_Power_V3.kicad_sch</a></li>
+<li><a href="../assets/SanBot_Robot_Power_V3.kicad_pcb">SanBot_Robot_Power_V3.kicad_pcb</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+<script src="https://giscus.app/client.js"
+        data-repo="opendutchsolutions/site"
+        data-repo-id="R_kgDORXLuVg"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORXLuVs4C3EpZ"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../sanbot_elf_tablet_hw/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Sanbot Elf Tablet">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Sanbot Elf Tablet
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../sanbot_elf_battery/" class="md-footer__link md-footer__link--next" aria-label="Next: Sanbot Elf Battery">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Sanbot Elf Battery
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.annotate", "content.code.copy", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

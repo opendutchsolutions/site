@@ -67,8 +67,8 @@ Those usually live in the `lcd0_para` section of the FEX file and contain values
 lcd_used = 1
 lcd_driver_name = "some_panel"
 lcd_if = 0
-lcd_x = 720
-lcd_y = 1280
+lcd_x = 1200
+lcd_y = 1920
 lcd_dclk_freq = ?
 lcd_pwm_used = ?
 lcd_pwm_freq = ?
@@ -295,8 +295,8 @@ And suddenly the entire board configuration appears in front of you:
 [lcd0_para]
 lcd_used = 1
 lcd_driver_name = "qihan_panel"
-lcd_x = 720
-lcd_y = 1280
+lcd_x = 1200
+lcd_y = 1920
 
 [ctp_para]
 ctp_used = 1

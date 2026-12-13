@@ -15,10 +15,10 @@ Some people have reached out over the past months after stumbling upon the blog 
 
 We thought it would be useful to have project pages describing each hardware board, so that people can repair the electronics themselves more easily. So we did! You can find them in the projects tab:
 
-- [Body board (MCU Down)](https://www.opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_mcu_down/)
-- [Head board (MCU Head)](https://www.opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_mcu_head/)
-- [Power Board](https://www.opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_power_board/)
-- [Battery](https://www.opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_battery/)
-- [Tablet](https://www.opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_tablet_hw/)
+- [Body board (MCU Down)](https://opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_mcu_down/)
+- [Head board (MCU Head)](https://opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_mcu_head/)
+- [Power Board](https://opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_power_board/)
+- [Battery](https://opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_battery/)
+- [Tablet](https://opendutchsolutions.tech/projects/open_source/sanbot/sanbot_elf_tablet_hw/)
 
 The power board page also has a reverse-engineered KiCad schematic and PCB.
